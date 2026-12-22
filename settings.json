@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "winteria.aternos.me",
-    "port": 48450,
+    "ip": "",
+    "port": 
     "version": "",
     "try-creative": false
   },
